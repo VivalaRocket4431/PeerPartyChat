@@ -170,3 +170,16 @@ ul.cards { list-style: none; padding: 0; margin: 0 0 1.5rem; }
 .tz-mountain > * { background: #f8b878; }
 .tz-central > * { background: #fcd56b; }
 .tz-eastern > * { background: #a3d18c; }
+
+/* Hero logo (top right) */
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/atkinson-hyperlegible-next-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+.hero-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: start; }
+.hero-logo { margin: 0; width: 180px; text-align: center; }
+.hero-logo img { width: 180px; height: 180px; border-radius: 0; }
+.hero-logo figcaption { margin-top: .6rem; font-family: "Atkinson Hyperlegible Next", var(--font); font-weight: 700; font-size: 1.4rem; line-height: 1.1; letter-spacing: .03em; color: var(--gold); }
+@media (max-width: 700px) {
+  .hero-head { gap: 1rem; }
+  .hero-logo { width: 96px; }
+  .hero-logo img { width: 96px; height: 96px; }
+  .hero-logo figcaption { font-size: .8rem; letter-spacing: .01em; }
+}
